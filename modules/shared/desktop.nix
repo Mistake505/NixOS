@@ -42,7 +42,10 @@
 
     umbriel.enable = true;
 
-    niri.enable = true;
+    niri = {
+      enable = true;
+      useNautilus = false;
+    };
 
     mango.enable = true;
 

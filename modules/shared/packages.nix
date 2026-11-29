@@ -36,7 +36,6 @@ services = {
     pywalfox-native
     capitaine-cursors
     gimp
-    nautilus
     equibop
     gnome-keyring
 
